@@ -1,0 +1,7 @@
+---
+apiVersion: v2
+name: eni-config
+description: A Helm chart for deploying ENI configuration resources
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
