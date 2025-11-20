@@ -1,0 +1,11 @@
+---
+apiVersion: crd.k8s.amazonaws.com/v1alpha1
+kind: ENIConfig
+metadata:
+  name: {{ .Values.availabilityZone }}
+spec:
+  subnet: {{ .Values.subnetId }}
+  securityGroups:
+    {{- range .Values.securityGroups }}
+    - {{ . }}
+    {{- end }}
